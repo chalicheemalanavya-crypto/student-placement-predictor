@@ -44,6 +44,9 @@ pip install -r requirements.txt
 Run the application:
 
 streamlit run app.py
+## Live Demo
+Project URL:
+https://student-placement-predictor-layfhlj5zmveavvkpgzffw.streamlit.app/
 
 Author
 
